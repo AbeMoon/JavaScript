@@ -1,5 +1,7 @@
 package com.inndata22.tienda.entity;
 
+import java.math.BigDecimal;
+
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
 import jakarta.persistence.Id;
@@ -20,6 +22,9 @@ public class ProductoEntity{
 
     @Column (name = "nombre")
     private String nombre;
+
+    @Column(name = "precio")
+    private BigDecimal precio;
 
     public ProductoEntity() {
     }
@@ -54,6 +59,14 @@ public class ProductoEntity{
 
     public void setNombre(String nombre) {
         this.nombre = nombre;
+    }
+
+    public BigDecimal getPrecio() {
+        return precio;
+    }
+
+    public void setPrecio(BigDecimal precio) {
+        this.precio = precio;
     }
 
 }
